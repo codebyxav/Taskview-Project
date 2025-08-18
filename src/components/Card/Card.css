@@ -1,0 +1,54 @@
+.card {
+  width: 30%;
+  height: 82px;
+  box-shadow: rgba(0, 0, 0, 0.05) 0px 6px 24px 0px, rgba(0, 0, 0, 0.08) 0px 0px 0px 1px;
+  border-radius: 5px;
+  position: relative;
+  overflow: hidden;
+  padding: 0 15px 0 15px;
+  display: flex;
+  justify-content: space-between;
+  background-color: hsl(210, 100%, 100%);
+}
+.card > span {
+  display: block;
+  width: 5px;
+  height: 100%;
+  background-color: purple;
+  position: absolute;
+  left: 0;
+}
+.card div:first-of-type {
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: space-around;
+  align-self: center;
+}
+.card div:first-of-type p {
+  font-size: 16px;
+}
+.card div:last-of-type {
+  width: 30%;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+}
+.card div:last-of-type span {
+  display: block;
+  width: 20px;
+  height: 20px;
+  margin-left: 5px;
+  position: relative;
+}
+.card div:last-of-type span:first-of-type svg {
+  width: 100%;
+  height: 100%;
+  fill: var(--info);
+}
+.card div:last-of-type span:last-of-type svg {
+  width: 100%;
+  height: 100%;
+  fill: var(--warning);
+}/*# sourceMappingURL=Card.css.map */

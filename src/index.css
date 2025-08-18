@@ -1,13 +1,77 @@
-body {
-  margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+@import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+.roboto-small {
+  font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 300;
+  font-style: normal;
+  font-variation-settings: "wdth" 100;
 }
 
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+.roboto-normal {
+  font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-variation-settings: "wdth" 100;
 }
+
+.roboto-large {
+  font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal;
+  font-variation-settings: "wdth" 100;
+}
+
+*, *::after, *::before {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --bg-dark: hsl(210 85% 91%);
+  --bg: hsl(210 100% 96%);
+  --bg-light: hsl(210 100% 100%);
+  --text: hsl(219 100% 7%);
+  --text-muted: hsl(209 47% 29%);
+  --highlight: hsl(210 100% 100%);
+  --border: hsl(210 30% 52%);
+  --border-muted: hsl(210 41% 64%);
+  --primary: hsl(207 78% 27%);
+  --secondary: hsl(38 100% 17%);
+  --danger: hsl(9 28% 41%);
+  --warning: hsl(51 36% 31%);
+  --success: hsl(125, 65%, 36%);
+  --info: hsl(217 30% 42%);
+}
+
+.dark-mode {
+  --bg-dark: hsl(223 100% 3%);
+  --bg: hsl(214 89% 5%);
+  --bg-light: hsl(209, 61%, 21%);
+  --text: hsl(210 100% 97%);
+  --text-muted: hsl(210 53% 71%);
+  --highlight: hsl(210 35% 40%);
+  --border: hsl(209 47% 29%);
+  --border-muted: hsl(208 75% 18%);
+  --primary: hsl(210 77% 71%);
+  --secondary: hsl(32 61% 63%);
+  --danger: hsl(9 37% 65%);
+  --warning: hsl(52 26% 54%);
+  --success: hsl(147 24% 57%);
+  --info: hsl(217 40% 66%);
+}
+
+html, body {
+  width: 100vw;
+  height: 1px;
+  min-height: 100vh;
+  background-color: var(--bg-light);
+  font-family: "Roboto";
+  font-weight: 400;
+}
+
+#root {
+  height: 100%;
+}/*# sourceMappingURL=index.css.map */
