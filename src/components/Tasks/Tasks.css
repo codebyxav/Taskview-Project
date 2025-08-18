@@ -12,6 +12,7 @@
   display: flex;
   align-items: center;
   position: relative;
+  margin-bottom: 15px;
 }
 .task-list div:first-of-type h2 {
   font-size: 20px;
