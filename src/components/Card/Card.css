@@ -9,6 +9,7 @@
   display: flex;
   justify-content: space-between;
   background-color: hsl(210, 100%, 100%);
+  color: aqua;
 }
 .card > span {
   display: block;
