@@ -28,7 +28,7 @@
   align-self: center;
 }
 .card div:first-of-type p {
-  font-size: 16px;
+  font-size: 12px;
 }
 .card div:last-of-type {
   width: 30%;
@@ -42,6 +42,7 @@
   height: 20px;
   margin-left: 5px;
   position: relative;
+  cursor: pointer;
 }
 .card div:last-of-type span:first-of-type svg {
   width: 100%;

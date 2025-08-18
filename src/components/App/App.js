@@ -6,6 +6,10 @@ import { useState } from 'react';
 
 function App() {
 
+  const [tasks, setTasks] = useState([]);
+  const [single, setSingle] = useState({});
+  const [ind, setInd] = useState(0);
+
   return (
     <div className="App">
       <div className="container">
@@ -13,9 +17,9 @@ function App() {
 
           <Header />
 
-          <Form />
+          <Form tasks={tasks} setTasks={setTasks} single={single} setSingle={setSingle} ind={ind} setInd={setInd} />
 
-          <Tasks />
+          <Tasks tasks={tasks} setTasks={setTasks} single={single} setSingle={setSingle} ind={ind} setInd={setInd} />
 
         </main>
       </div>
