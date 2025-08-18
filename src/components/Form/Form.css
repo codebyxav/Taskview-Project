@@ -1,6 +1,7 @@
 .form-container {
   width: 50%;
   height: 10%;
+  background-color: var(--highlight);
   box-shadow: rgba(0, 0, 0, 0.05) 0px 6px 24px 0px, rgba(0, 0, 0, 0.08) 0px 0px 0px 1px;
   border-radius: 5px;
   margin: 75px 0 25px 0;

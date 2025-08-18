@@ -2,13 +2,17 @@ import './App.css';
 import Header from '../Header/Header';
 import Form from '../Form/Form';
 import Tasks from '../Tasks/Tasks';
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 
 function App() {
 
-  const [tasks, setTasks] = useState([]);
+  const [tasks, setTasks] = useState(JSON.parse(localStorage.getItem('taskList')) || []);
   const [single, setSingle] = useState({});
   const [ind, setInd] = useState(0);
+
+  useEffect(() => {
+    localStorage.setItem("taskList", JSON.stringify(tasks));
+  },[tasks]);
 
   return (
     <div className="App">

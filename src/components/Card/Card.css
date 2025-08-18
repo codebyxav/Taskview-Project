@@ -29,6 +29,7 @@
 }
 .card div:first-of-type p {
   font-size: 12px;
+  color: hsl(219, 100%, 7%);
 }
 .card div:last-of-type {
   width: 30%;

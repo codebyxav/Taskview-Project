@@ -36,8 +36,6 @@ export default function Form({ tasks, setTasks, single, setSingle, ind, setInd }
         time: `${date.toLocaleDateString()} ${date.toLocaleTimeString()}`
       }
 
-      console.log(single);
-
       setTasks([...tasks, info]);
       e.target.task.value = '';
       setSingle({});
@@ -54,10 +52,10 @@ export default function Form({ tasks, setTasks, single, setSingle, ind, setInd }
             placeholder='Add Task'
              maxLength={25} 
              autoComplete="off" 
-             value={single.text}
+             value={single.text || ''}
              onChange={(e) => changeValue(e)}
              />
-            <button type='submit'>Add</button>
+            <button type='submit'>{single.id ? "Update" : "Add"}</button>
         </form>
     </div>
   )
