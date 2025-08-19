@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/Taskview-Project/static/css/main.be93d84e.css",
+    "main.js": "/Taskview-Project/static/js/main.8fb0d26f.js",
+    "index.html": "/Taskview-Project/index.html",
+    "main.be93d84e.css.map": "/Taskview-Project/static/css/main.be93d84e.css.map",
+    "main.8fb0d26f.js.map": "/Taskview-Project/static/js/main.8fb0d26f.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.be93d84e.css",
+    "static/js/main.8fb0d26f.js"
+  ]
+}
